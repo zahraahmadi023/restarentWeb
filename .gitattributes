@@ -1,0 +1,27 @@
+# همه فایل‌های متنی رو به صورت خودکار استاندارد کن
+* text=auto
+
+# فایل‌های HTML و CSS و JS همیشه با LF ذخیره بشن
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+
+# فایل‌های JSON و YAML و TXT هم همیشه LF
+*.json text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.txt  text eol=lf
+
+# فایل‌های Markdown مثل README
+*.md   text eol=lf
+
+# باینری‌ها (مثل عکس‌ها یا فونت‌ها) نباید تغییر کنن
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.svg binary
+*.ico binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
